@@ -1,0 +1,33 @@
+{
+  "allowMovement": {
+    "net.minecraft.class_434": true,
+    "fabric.net.mca.client.gui.InteractScreen": true,
+    "com.tiviacz.travelersbackpack.client.screen.TravelersBackpackHandledScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "com.leobeliik.extremesoundmuffler.gui.MufflerScreen": true,
+    "net.minecraft.class_433": true,
+    "me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen": true,
+    "loaderCommon.fabric.com.seibel.distanthorizons.common.wrappers.gui.ClassicConfigGUI$ConfigScreen": true,
+    "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
+    "net.coderbot.iris.gui.screen.ShaderPackScreen": true,
+    "org.vivecraft.client.gui.settings.GuiMainVRSettings": true,
+    "org.vivecraft.client.gui.settings.GuiRoomscaleSettings": true,
+    "org.vivecraft.client.gui.settings.GuiVRControls": true,
+    "org.vivecraft.client.gui.settings.GuiStandingSettings": true,
+    "org.vivecraft.client.gui.settings.GuiFreeMoveSettings": true,
+    "org.vivecraft.client.gui.settings.GuiRenderOpticsSettings": true,
+    "immersive_aircraft.client.gui.VehicleScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.IntroductionOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.SkipOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.MicOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.SpeakerOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.ActivationOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.VoiceActivationOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.FinalOnboardingScreen": true
+  },
+  "hideBackground": {
+    "com.tiviacz.travelersbackpack.client.screen.TravelersBackpackHandledScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "com.leobeliik.extremesoundmuffler.gui.MufflerScreen": true
+  }
+}

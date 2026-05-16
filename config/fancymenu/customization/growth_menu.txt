@@ -1,0 +1,629 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1709547340446
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:4f69559e-f8d3-4ef1-8084-abc67e228f3d-1709547303005] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+}
+
+element {
+  button_element_executable_block_identifier = 20b27249-845d-4c27-a742-b3c7366ee416-1709547236284
+  [executable_action_instance:1fbc42cb-346c-4937-9704-9eefc12ef67f-1709547236286][action_type:openlink] = https://discord.gg/NJbg2YsNfe
+  [executable_block:20b27249-845d-4c27-a742-b3c7366ee416-1709547236284][type:generic] = [executables:1fbc42cb-346c-4937-9704-9eefc12ef67f-1709547236286;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = Discord
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = 55b47407-5c71-4d64-9d8d-accd76a977041704815058507
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -100
+  y = 63
+  width = 47
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 6d55f27a-c128-4273-b819-9565011223e6-1709547236286
+  [loading_requirement_container_meta:6d55f27a-c128-4273-b819-9565011223e6-1709547236286] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = b5821dd9-a5e6-4fb0-a401-d6faa9fca165-1709547236286
+  [executable_action_instance:77510205-6342-4baa-b3da-62bb7847c67b-1709547236286][action_type:openlink] = https://www.twitch.tv/marijnisn00b
+  [executable_block:b5821dd9-a5e6-4fb0-a401-d6faa9fca165-1709547236286][type:generic] = [executables:77510205-6342-4baa-b3da-62bb7847c67b-1709547236286;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = Twitch
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = 4eab8f45-28d0-4b37-80e6-233084b552e51704815085729
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 53
+  y = 63
+  width = 47
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = ce843096-ca4e-4980-9ae4-0d2b86a68ea7-1709547236286
+  [loading_requirement_container_meta:ce843096-ca4e-4980-9ae4-0d2b86a68ea7-1709547236286] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = 6d7e21e4-4eb7-4f41-b258-ef231ae479c1-1709547236287
+  [executable_action_instance:5b83dbb2-861c-49c6-a8c7-d7ae3e2f66f2-1709547236287][action_type:openlink] = https://www.youtube.com/channel/UCD5_I0BQlPeRk15P5RCBfhQ
+  [executable_block:6d7e21e4-4eb7-4f41-b258-ef231ae479c1-1709547236287][type:generic] = [executables:5b83dbb2-861c-49c6-a8c7-d7ae3e2f66f2-1709547236287;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = YouTube
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = a01ce6d8-1991-4dc8-9e8b-8cc8a7a9f5001704815238383
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 2
+  y = 63
+  width = 48
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = ce37ca05-8576-43f3-8b10-10db5b47fb3c-1709547236287
+  [loading_requirement_container_meta:ce37ca05-8576-43f3-8b10-10db5b47fb3c-1709547236287] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = 4d7b0bf6-99b5-4a2c-aa6d-6c3f86427c19-1709547236287
+  [executable_action_instance:d3aa91c5-31d9-4c8b-a009-5778218dc76b-1709547236287][action_type:openlink] = https://ko-fi.com/marijnisn00b
+  [executable_block:4d7b0bf6-99b5-4a2c-aa6d-6c3f86427c19-1709547236287][type:generic] = [executables:d3aa91c5-31d9-4c8b-a009-5778218dc76b-1709547236287;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = Donate
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = e9ed57bf-3b49-4b15-ae03-c5233bbdb1001704815253332
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -50
+  y = 63
+  width = 48
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = d08474d1-f253-4981-a99d-c960cd10937d-1709547236287
+  [loading_requirement_container_meta:d08474d1-f253-4981-a99d-c960cd10937d-1709547236287] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = af27e7a9-ba46-4186-967a-23a3648994f0-1709547236287
+  [executable_action_instance:24e9d668-99e9-497f-9651-1c368844675c-1709547236287][action_type:openlink] = https://billing.kinetichosting.net/aff.php?aff=666
+  [executable_block:af27e7a9-ba46-4186-967a-23a3648994f0-1709547236287][type:generic] = [executables:24e9d668-99e9-497f-9651-1c368844675c-1709547236287;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  label = Host a Server
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = 8c7933b0-d35f-43e7-8a6c-efcc0fc533d31704815526307
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 2
+  y = 16
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 2b9f155b-2751-437f-b6ce-79e611b2ef41-1709547236287
+  [loading_requirement_container_meta:2b9f155b-2751-437f-b6ce-79e611b2ef41-1709547236287] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/growth_vr.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  element_type = image
+  instance_identifier = 488fd837-fc39-4934-a232-30221391f11e1706012968482
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -129
+  y = -143
+  width = 258
+  height = 100
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = f322f966-2db2-4593-a30c-d8989e0a54e7-1709547236287
+  [loading_requirement_container_meta:f322f966-2db2-4593-a30c-d8989e0a54e7-1709547236287] = [groups:][instances:]
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = d112233d-16d3-4f53-bcb6-cfa57462c010-1709547236272
+  [executable_block:d112233d-16d3-4f53-bcb6-cfa57462c010-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -100
+  y = -32
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 327ad13d-dcab-4918-94f1-4fb028ffbe3b-1709547236272
+  [loading_requirement_container_meta:327ad13d-dcab-4918-94f1-4fb028ffbe3b-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 47906ff7-47a6-4b83-8199-caaad4eba4ad-1709547236272
+  [executable_block:47906ff7-47a6-4b83-8199-caaad4eba4ad-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 2
+  y = 39
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 7d613eb9-edb4-4153-b86a-4ed6dbaa207d-1709547236272
+  [loading_requirement_container_meta:7d613eb9-edb4-4153-b86a-4ed6dbaa207d-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 312903d5-5e11-445a-8446-b57f4b0f58fd-1709547236272
+  [executable_block:312903d5-5e11-445a-8446-b57f4b0f58fd-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = modmenu_titlescreen_mods_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -100
+  y = 16
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = fd3dcb8f-6a3c-4b8c-bd78-e2372d226ff5-1709547236272
+  [loading_requirement_container_meta:fd3dcb8f-6a3c-4b8c-bd78-e2372d226ff5-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 82bab816-7d56-4d67-8c50-d2e27127a0a3-1709547236272
+  [executable_block:82bab816-7d56-4d67-8c50-d2e27127a0a3-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -100
+  y = 40
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = f00da48f-5d75-4594-a3b9-f09180b47358-1709547236272
+  [loading_requirement_container_meta:f00da48f-5d75-4594-a3b9-f09180b47358-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = dc367be6-a429-436b-8a38-1f71dce743cb-1709547236272
+  [executable_block:dc367be6-a429-436b-8a38-1f71dce743cb-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 220
+  y = 174
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = d329d990-1361-4e96-840d-2cff2f9bb4a2-1709547236272
+  [loading_requirement_container_meta:d329d990-1361-4e96-840d-2cff2f9bb4a2-1709547236272] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 30ce1932-d3f1-4ef2-8fa8-44e8be92e0b9-1709547236267
+  [executable_block:30ce1932-d3f1-4ef2-8fa8-44e8be92e0b9-1709547236267][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -100
+  y = -8
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 66298cbe-4689-442a-b11d-ee4e81ac254f-1709547236267
+  [loading_requirement_container_meta:66298cbe-4689-442a-b11d-ee4e81ac254f-1709547236267] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 2fe64d1f-e20b-4438-a311-564522ee77c5-1709547236273
+  [executable_block:2fe64d1f-e20b-4438-a311-564522ee77c5-1709547236273][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = 604346
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 103
+  y = -8
+  width = 56
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 9b3386a2-c607-487f-b4fb-3865148b69b6-1709547236273
+  [loading_requirement_container_meta:9b3386a2-c607-487f-b4fb-3865148b69b6-1709547236273] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 63684819-ae35-434d-bb9f-d7707b3dd8bf-1709547303008
+  [executable_block:63684819-ae35-434d-bb9f-d7707b3dd8bf-1709547303008][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_copyright_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 442
+  y = 350
+  width = 196
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 746d50c6-b09f-4fc6-84b0-96fd04578f83-1709547303008
+  [loading_requirement_container_meta:746d50c6-b09f-4fc6-84b0-96fd04578f83-1709547303008] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 8911ca57-cc6e-4b02-8e3a-b6a28bff472f-1709547236272
+  [executable_block:8911ca57-cc6e-4b02-8e3a-b6a28bff472f-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -123
+  y = 39
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 468a75a1-6d92-4c57-b2f3-17565ee2e018-1709547236272
+  [loading_requirement_container_meta:468a75a1-6d92-4c57-b2f3-17565ee2e018-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 8a5e350a-e9ff-4064-b00e-6d1627ff6bec-1709547236273
+  [executable_block:8a5e350a-e9ff-4064-b00e-6d1627ff6bec-1709547236273][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = 604310
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 103
+  y = -32
+  width = 56
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 085b6eb4-c92f-462c-8967-4086a3c3067c-1709547236273
+  [loading_requirement_container_meta:085b6eb4-c92f-462c-8967-4086a3c3067c-1709547236273] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = ad9ee728-e1a7-408a-896c-49e961df2e84-1709547236272
+  [executable_block:ad9ee728-e1a7-408a-896c-49e961df2e84-1709547236272][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 103
+  y = 39
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = e84f097b-5ee6-41fe-896d-9b4768c7a5f0-1709547236272
+  [loading_requirement_container_meta:e84f097b-5ee6-41fe-896d-9b4768c7a5f0-1709547236272] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+deep_element {
+  element_type = title_screen_logo
+  instance_identifier = deep:title_screen_logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 183
+  y = 30
+  width = 274
+  height = 52
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 58435242-e59a-4192-8a92-984615fdc0a2-1709547303007
+  [loading_requirement_container_meta:58435242-e59a-4192-8a92-984615fdc0a2-1709547303007] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_branding
+  instance_identifier = deep:title_screen_branding
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 2
+  y = 308
+  width = 128
+  height = 50
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = ddc41a91-2862-4ea3-a956-af738fc784c2-1709547303007
+  [loading_requirement_container_meta:ddc41a91-2862-4ea3-a956-af738fc784c2-1709547303007] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_splash
+  instance_identifier = deep:title_screen_splash
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-centered
+  x = -78
+  y = 49
+  width = 60
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 719ecce5-7964-4c3a-a40c-051106dc93ef-1709547303007
+  [loading_requirement_container_meta:719ecce5-7964-4c3a-a40c-051106dc93ef-1709547303007] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_realms_notification
+  instance_identifier = deep:title_screen_realms_notification
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 423
+  y = 190
+  width = 13
+  height = 13
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 85c4d702-e81e-4c8c-a794-68823fead2e2-1709547303007
+  [loading_requirement_container_meta:85c4d702-e81e-4c8c-a794-68823fead2e2-1709547303007] = [groups:][instances:]
+  is_hidden = true
+}
+
