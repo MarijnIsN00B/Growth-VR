@@ -39,7 +39,6 @@
   "useFeedingAnimalsImmersive": true,
   "useShulkerImmersive": true,
   "allowPettingAnythingLiving": false,
-  "useShieldImmersive": true,
   "rangedGrabRange": -1.0,
   "useBeaconImmersive": true,
   "useBarrelImmersive": true,
@@ -54,20 +53,20 @@
   "useTinkersConstructCraftingStationImmersive": true,
   "useLecternImmersive": true,
   "useBucketAndBottleImmersive": true,
-  "commonConfigVersion": 2,
+  "commonConfigVersion": 3,
   "clientConfigVersion": 4,
   "crouchMode": "BYPASS_IMMERSIVE",
   "itemGuidePreset": "CUSTOM",
   "itemGuideCustomColorData": {
-    "transitionTimeMS": 5000,
+    "transitionTimeMS": 5000.0,
     "selectedColors": [
-      759758682
+      7.59758682E8
     ],
     "rangedGrabColors": [
-      1526778111
+      1.526778111E9
     ],
     "colors": [
-      771751935
+      7.71751935E8
     ]
   }
 }

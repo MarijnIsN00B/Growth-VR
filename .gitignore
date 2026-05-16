@@ -1,29 +1,23 @@
 # Ignore runtime stuff
-.replay_cache/
+.fabric/
+.mixin.out/
 coremods/
 crash-reports/
-dumps/
-lightspeed-cache/
-local/
 logs/
-mod_data/
+moddata/
 modernfix/
 mods/.index
-replay_recordings/
+moonlight-global-datapacks/
 saves/
 screenshots/
 server-resource-packs/
 shaderpacks/
-temp/
 texturepacks/
-trees/
-emi.json
 fabricloader.log
+irisUpdateInfo.json
 options.txt
 servers.dat
 servers.dat_old
-supportercache.json
-usernamecache.json
 usercache.json
 
 # Ignore launcher-specific files
